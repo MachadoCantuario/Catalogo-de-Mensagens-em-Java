@@ -1,0 +1,36 @@
+--------Menu--------
+<1> Mensagens Diarias
+<2> Mensagens Parabenizatórias
+<3> Mensagens Datas Comemorativas
+--------> Opçao: 3
+
+------>Escolha um trimestre do ano:
+<1> 1ºTrimestre (Janeiro,Feveriro,Março)
+<2> 2ºTrimestre (Abril,Maio,Junho)
+<3> 3ºTrimestre (julho,Agosto,Setembro)
+<4> 4ºTrimeste (Outubro,Novembro,Dezembro)
+------>Opçao: 1
+ -------Escolha o Feriado desejado-------
+
+
+1.Confraternizaçao Universal (01 de Janeiro)
+2.Carnaval (16 e 17 de Fevereiro)
+3.Quarta-feira de Cinzas (18 de Fevereiro)
+4.Dia das Mulheres (8 de Março)
+5.Dia do Consumidor (15 de Março)
+
+-------> Numero da Data desejada:  2
+
+----- Opçoes de frase para: 2.Carnaval (16 e 17 de Fevereiro)-----
+1.O Carnaval chegou para colorir o nosso caminho e trazer leveza para a nossa rotina. Que esses dias preencham o nosso coraç?o de alegria!
+
+2.Que o feriado renove as nossas forças e cuide da nossa paz, seja na folia ou no aconchego do nosso descanso.
+
+3.Tempo de celebrar a nossa liberdade e espalhar sorrisos. Que a energia do Carnaval contagie o nosso ano inteiro e desperte o nosso melhor lado!
+
+
+----- Deseja reiniciar o Catalogo? -----
+<1> Sim
+<2> Nao
+--------> Opçao: 2
+-----Fim de programa-----
